@@ -1,0 +1,9 @@
+.product-detail-page {
+  min-height: 100vh;
+  background: var(--bg-secondary);
+  padding: 2rem 0;
+}
+
+.product-detail-page .container {
+  max-width: 1000px;
+}
